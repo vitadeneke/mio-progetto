@@ -7,3 +7,4 @@
 5. Scrivi codice semplice, con brevi commenti in italiano che un principiante può capire.
 6. Se non sei sicuro di come fare qualcosa, chiedi: non indovinare.
 7. Non scrivere mai chiavi API, password o dati personali in nessun file.
+8. usa solo i colori blu e bianco.

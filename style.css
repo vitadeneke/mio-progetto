@@ -6,3 +6,7 @@ body {
   padding: 0 16px;                /* spazio ai lati, utile sul telefono */
   line-height: 1.5;               /* spazio tra le righe */
 }
+
+#pulsante-ciao {
+  cursor: pointer;
+}
