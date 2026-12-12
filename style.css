@@ -9,4 +9,6 @@ body {
 
 #pulsante-ciao {
   cursor: pointer;
+  background-color: #003366;
+  color: #ffffff;
 }
